@@ -1,6 +1,6 @@
 # Projektsida för DCAT-AP-Processorn
 
-Det primära användningsfallet är att stödja offentliga organisationer att **automatiskt** exponera sina befintliga API:er på dataportalen.se. Idag finns det betydligt mer öppna data och API:er än vad som visas på dataportalen.se, förhoppningen är att denna mjukvara kan sänka trösklarna för organisationer som vill exponera sin data. Idén är att med en "knapptryckning" kunna transformera en specification ([OAS](https://swagger.io/specification/)) för API:er till en [DCAT-AP-SE kompatibel fil](https://docs.dataportal.se/dcat/en/) som är det formella kravet för att synas på dataportalen.
+Det primära användningsfallet är att stödja offentliga organisationer att **automatiskt** exponera sina befintliga API:er på dataportalen.se. Idag finns det betydligt mer öppna data och API:er än vad som visas på dataportalen.se, förhoppningen är att denna mjukvara kan sänka trösklarna för organisationer som vill exponera sin data. Idén är att med en "knapptryckning" kunna transformera en specification ([OAS](https://swagger.io/specification/) eller [RAML](https://raml.org/)) för API:er till en [DCAT-AP-SE kompatibel fil](https://docs.dataportal.se/dcat/en/) som är det formella kravet för att synas på dataportalen.
 
 ## Introduktion till mjukvaran.
 
