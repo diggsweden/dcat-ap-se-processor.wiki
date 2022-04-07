@@ -20,5 +20,5 @@ Från Mars och framåt är fokuset att hitta användare. Inga nya funktioner kom
 
 ## Kontakt
 
-[Skapa en issue](https://github.com/DIGGSweden/DCAT-AP-SE-Processor/issues/new/choose) om du har ett förbättringsförslag eller har hittat ett fel. För diskussioner så för vi gärna de öppet i [dataportalens forum](https://community.dataportal.se/).
+[Skapa en issue](https://github.com/DIGGSweden/DCAT-AP-SE-Processor/issues/new/choose) om du har ett förbättringsförslag eller har hittat ett fel. För diskussioner så förs de primärt i [dataportalens forum](https://community.dataportal.se/).
 
